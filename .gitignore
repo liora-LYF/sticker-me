@@ -60,3 +60,7 @@ credentials*.json
 !/assets/style-references/S09.png
 !/assets/style-previews/S10.png
 !/assets/style-references/S10.png
+
+!/assets/examples/
+!/assets/examples/*.png
+!/assets/examples/*.gif

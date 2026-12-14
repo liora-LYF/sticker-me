@@ -1,8 +1,60 @@
 # 百变表情包 · Sticker Me
 
-V1.0.0　刘易肥 / Super Liuyifei　·　Skill ID `sticker-me`
-
 上传一张照片，把自己、宠物或原创角色做成一套能在聊天里用的表情包。先选风格、看九款文案和动作，再生成静态贴纸。喜欢哪一张，就把它做成循环 GIF。
+
+## 从静态贴纸到动态表情
+
+左右两边的同一位置是同一款表情。点击任意一张可放大查看。
+
+### 人物篇 · 复古人偶
+
+<table>
+<tr><th colspan="2">静态 PNG</th><th colspan="2">动态 GIF</th></tr>
+<tr>
+<td width="25%" align="center"><a href="assets/examples/doll-01.png"><img src="assets/examples/doll-01.png" width="210" alt="美丽且稳定发疯（静态）"></a></td>
+<td width="25%" align="center"><a href="assets/examples/doll-02.png"><img src="assets/examples/doll-02.png" width="210" alt="不急，死到临头再说（静态）"></a></td>
+<td width="25%" align="center"><a href="assets/examples/doll-01.gif"><img src="assets/examples/doll-01.gif" width="210" alt="美丽且稳定发疯（动态）"></a></td>
+<td width="25%" align="center"><a href="assets/examples/doll-02.gif"><img src="assets/examples/doll-02.gif" width="210" alt="不急，死到临头再说（动态）"></a></td>
+</tr>
+<tr>
+<td width="25%" align="center"><a href="assets/examples/doll-03.png"><img src="assets/examples/doll-03.png" width="210" alt="好的呢～（静态）"></a></td>
+<td width="25%" align="center"><a href="assets/examples/doll-04.png"><img src="assets/examples/doll-04.png" width="210" alt="老天奶（静态）"></a></td>
+<td width="25%" align="center"><a href="assets/examples/doll-03.gif"><img src="assets/examples/doll-03.gif" width="210" alt="好的呢～（动态）"></a></td>
+<td width="25%" align="center"><a href="assets/examples/doll-04.gif"><img src="assets/examples/doll-04.gif" width="210" alt="老天奶（动态）"></a></td>
+</tr>
+<tr>
+<td width="25%" align="center"><a href="assets/examples/doll-05.png"><img src="assets/examples/doll-05.png" width="210" alt="已读，不值得回（静态）"></a></td>
+<td width="25%" align="center"><a href="assets/examples/doll-06.png"><img src="assets/examples/doll-06.png" width="210" alt="事情有了新的退展（静态）"></a></td>
+<td width="25%" align="center"><a href="assets/examples/doll-05.gif"><img src="assets/examples/doll-05.gif" width="210" alt="已读，不值得回（动态）"></a></td>
+<td width="25%" align="center"><a href="assets/examples/doll-06.gif"><img src="assets/examples/doll-06.gif" width="210" alt="事情有了新的退展（动态）"></a></td>
+</tr>
+</table>
+
+### 宠物篇 · 异瞳卷毛猫
+
+<table>
+<tr><th colspan="2">静态 PNG</th><th colspan="2">动态 GIF</th></tr>
+<tr>
+<td width="25%" align="center"><a href="assets/examples/cat-01.png"><img src="assets/examples/cat-01.png" width="210" alt="加油（静态）"></a></td>
+<td width="25%" align="center"><a href="assets/examples/cat-02.png"><img src="assets/examples/cat-02.png" width="210" alt="哈哈大笑（静态）"></a></td>
+<td width="25%" align="center"><a href="assets/examples/cat-01.gif"><img src="assets/examples/cat-01.gif" width="210" alt="加油（动态）"></a></td>
+<td width="25%" align="center"><a href="assets/examples/cat-02.gif"><img src="assets/examples/cat-02.gif" width="210" alt="哈哈大笑（动态）"></a></td>
+</tr>
+<tr>
+<td width="25%" align="center"><a href="assets/examples/cat-03.png"><img src="assets/examples/cat-03.png" width="210" alt="满头问号（静态）"></a></td>
+<td width="25%" align="center"><a href="assets/examples/cat-04.png"><img src="assets/examples/cat-04.png" width="210" alt="懒洋洋（静态）"></a></td>
+<td width="25%" align="center"><a href="assets/examples/cat-03.gif"><img src="assets/examples/cat-03.gif" width="210" alt="满头问号（动态）"></a></td>
+<td width="25%" align="center"><a href="assets/examples/cat-04.gif"><img src="assets/examples/cat-04.gif" width="210" alt="懒洋洋（动态）"></a></td>
+</tr>
+<tr>
+<td width="25%" align="center"><a href="assets/examples/cat-05.png"><img src="assets/examples/cat-05.png" width="210" alt="震惊（静态）"></a></td>
+<td width="25%" align="center"><a href="assets/examples/cat-06.png"><img src="assets/examples/cat-06.png" width="210" alt="有问题吗？（静态）"></a></td>
+<td width="25%" align="center"><a href="assets/examples/cat-05.gif"><img src="assets/examples/cat-05.gif" width="210" alt="震惊（动态）"></a></td>
+<td width="25%" align="center"><a href="assets/examples/cat-06.gif"><img src="assets/examples/cat-06.gif" width="210" alt="有问题吗？（动态）"></a></td>
+</tr>
+</table>
+
+## 十种视觉风格
 
 ![Sticker Me 十种风格总览，第一行 S01 至 S05，第二行 S06 至 S10](assets/gallery.png)
 
